@@ -23,22 +23,27 @@ No missing values or duplicate rows
 3	👩 Female customers generate 32% of revenue ($75K) but received 0 discounts and hold 0 subscriptions
 4	👕 Clothing leads revenue with $104,264 (44.5% of purchases), followed by Accessories with $74,200
 5	🍂 Seasonality: Footwear in Fall has the highest average purchase ($63.71). Outerwear in Spring has the lowest ($54.63)
+
+
 ✅ Recommendations
 Review the discount program. It lowers margins without raising spending
 Extend loyalty and subscription offers to female customers, an untapped third of revenue
 Plan inventory around Clothing and Accessories, and time Footwear promotions for Fall
+
 🧰 What I Did with Each Tool
 Tool	Work
 Excel	COUNTIF / AVERAGEIF functions, Pivot Tables (category revenue, season × category), charts
 SQL	Queries on an HR database: filtering, GROUP BY, HAVING, aggregations (COUNT, AVG, MIN, MAX)
 Python	Data loading, data quality checks, descriptive statistics, and EDA with Pandas
 Power BI	Interactive dashboard with KPIs and slicers
+
 📁 Files
 File	Description
 Customer_Purchase_Analysis.ipynb	Python EDA notebook
 Customer_Purchase_Dashboard.pbix	Power BI dashboard
 Final_Project_dataset.xlsx	Dataset + Excel analysis
 Customer_Purchase_Analysis_Report.pdf	Full written report
+
 🛠️ Tools
 
 Excel · SQL · Python (Pandas, NumPy) · Power BI · Google Colab
